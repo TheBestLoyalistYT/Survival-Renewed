@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 0.6,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "imposter-knife:grass_threads",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wheat_seeds",
+          "weight": 8
+        }
+      ]
+    }
+  ]
+}
